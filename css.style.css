@@ -1,0 +1,126 @@
+@font-face {
+  font-family: "Minecraft";
+  src: url("./multimedia/Minecraft.ttf") format('truetype');
+}
+
+body {
+  margin: 0;
+  background: #000000;
+  font-family: "Minecraft", sans-serif;
+  color: white;
+  text-align: center;
+}
+
+header {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 50px;
+  color: #da64b2;
+  text-shadow: 2px 2px #4b0082;
+  letter-spacing: 5px;
+}
+
+
+.game-info-container {
+  display: flex; 
+  justify-content: center; 
+  margin-bottom: 20px;
+  width: 100%; 
+}
+
+.info-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  border: 5px solid #ab62ad;
+  border-radius: 15px;
+  background-color: rgba(43, 4, 38, 0.521);
+  box-shadow: 0 0 15px #ab62ad;
+  width: fit-content;
+}
+
+.info-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 25px;
+  color: #fff;
+  background-color: #273246;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #fff;
+}
+
+
+.container {
+  width: 800px;
+  height: 600px;
+  margin: 0 auto;
+  position: relative;
+  background-image: url("./multimedia/fondo.png"); 
+  background-size: cover;
+  background-position: center;
+  border: 10px solid #fff;
+  box-shadow: 0 0 20px #000;
+  overflow: hidden;
+}
+
+.globo {
+  width: 80px;
+  position: absolute;
+  transition: transform 0.2s, top 1s, left 1s;
+}
+
+.globo:hover {
+  transform: scale(1.1);
+  cursor: crosshair;
+}
+
+
+.globo1  { top: 50px;  left: 50px; }
+.globo2  { top: 50px;  left: 250px; }
+.globo3  { top: 50px;  left: 450px; }
+.globo4  { top: 50px;  left: 650px; }
+.globo5  { top: 50px;  left: 850px; }
+.globo6  { top: 50px;  left: 1050px; }
+.globo7  { top: 200px; left: 150px; }
+.globo8  { top: 200px; left: 350px; }
+.globo9  { top: 200px; left: 550px; }
+.globo10 { top: 200px; left: 750px; }
+.globo11 { top: 200px; left: 950px; }
+.globo12 { top: 350px; left: 50px; }
+.globo13 { top: 350px; left: 250px; }
+.globo14 { top: 350px; left: 450px; }
+.globo15 { top: 350px; left: 650px; }
+.globo16 { top: 350px; left: 850px; }
+.globo17 { top: 350px; left: 1050px; }
+.globo18 { top: 500px; left: 150px; }
+.globo19 { top: 500px; left: 350px; }
+.globo20 { top: 500px; left: 550px; }
+.globo21 { top: 500px; left: 750px; }
+.globo22 { top: 500px; left: 950px; }
+.globo23 { top: 650px; left: 550px; }
+
+.win, .lose {
+  width: 400px;
+  padding: 50px;
+  border-radius: 10px;
+  background-color: rgba(218, 100, 178, 0.76);
+  color: #ffffff;
+  font-size: 40px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  border: 10px solid #ab62ad;
+  text-align: center;
+  justify-content: center;
+  z-index: 10;
+}
